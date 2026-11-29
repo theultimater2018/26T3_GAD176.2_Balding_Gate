@@ -15,6 +15,7 @@ namespace QuestFramework
 
         public Q1Objective objectiveScript;
         public StartQ2 startQ2Script;
+        public GameObject quest2Object;
 
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Start()
@@ -22,6 +23,7 @@ namespace QuestFramework
             completedQuestTitleBox.SetActive(false);
             questTargetPrompt.SetActive(true);
             speech1finished = false;
+            quest2Object.SetActive(false);
         }
 
         // Update is called once per frame
@@ -84,6 +86,7 @@ namespace QuestFramework
                 questTitleBox.SetActive(false);
                 isQuestOneOver = true;
                 hasQuestOnebeenHandedIn = true;
+                quest2Object.SetActive(true);
             }
         }
 

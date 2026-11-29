@@ -14,6 +14,7 @@ namespace QuestFramework
         public bool hasQuestOnebeenHandedIn = false; // Checks if the player has handed in the quest, by finishing the dialogue with the quest giver after completing the quest objective to start the next quest      
       
         public GameObject dialogueSpeakerTilte; // The title of the dialogue speaker, which is usually the quest giver or an NPC
+        public GameObject speakerName;
         public GameObject UIInteractPrompt; // The UI prompt that appears when the player is in range of the quest giver or an NPC to interact with them, usuanlly a button prompt to press a key to interact with them (Space)
         public GameObject questTargetPrompt; // The floor prompt that appears when the player is in range of the quest giver or an NPC to interact with them, usuanlly a zone that highlights the area where the player can interact with them
 
@@ -32,6 +33,7 @@ namespace QuestFramework
 
             dialogueSpeakerTilte.SetActive(false);
             UIInteractPrompt.SetActive(false);
+            speakerName.SetActive(false);
 
             questInfoBox.SetActive(false);
 
@@ -65,7 +67,7 @@ namespace QuestFramework
         {
             dialogueBox.SetActive(true);
             dialogueSpeakerTilte.SetActive(true);
-
+            speakerName.SetActive(true);
 
         }
 
@@ -73,6 +75,7 @@ namespace QuestFramework
         {
             dialogueBox.SetActive(false);
             dialogueSpeakerTilte.SetActive(false);
+            speakerName.SetActive(false);
         }
     }
 }
