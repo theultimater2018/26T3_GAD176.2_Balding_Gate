@@ -8,7 +8,7 @@ namespace RyanBH.Progression.Stats
         [SerializeField] protected string statName;
         [SerializeField] protected int baseValue;
         [SerializeField] protected int currentValue;
-        /// <summary> This value will be updated based on the Character Customizer </summary>
+        /// <summary> This value will be updated based on the Character Customizer. </summary>
         [SerializeField] protected int assignedValue;
 
         #region Get the variables
