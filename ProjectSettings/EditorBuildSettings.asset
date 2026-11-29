@@ -12,7 +12,10 @@ EditorBuildSettings:
     path: Assets/Layout/Scenes/MainMenu.unity
     guid: 25ab31cc8acf5f24e87f359d64ebb354
   - enabled: 1
-    path: Assets/Layout/Scenes/Main Level/Main Level.unity
+    path: Assets/Layout/Scenes/CharacterCreationSTANDIN.unity
+    guid: d93473c7eb7c80843a89b1354c08d378
+  - enabled: 1
+    path: Assets/Layout/Scenes/Main Level.unity
     guid: e42fe33a2390b6342abe97cb24cfb678
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

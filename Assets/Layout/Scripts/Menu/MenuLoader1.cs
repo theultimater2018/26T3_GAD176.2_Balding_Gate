@@ -3,6 +3,9 @@ using UnityEngine.SceneManagement;
 
 public class MenuLoader1 : MonoBehaviour
 {
+
+    public string TargetScene;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -17,6 +20,6 @@ public class MenuLoader1 : MonoBehaviour
 
     public void StartGame()
     {
-        SceneManager.LoadScene("Main Level");
+        SceneManager.LoadScene(TargetScene);
     }
 }

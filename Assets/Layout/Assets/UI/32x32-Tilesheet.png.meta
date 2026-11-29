@@ -1538,8 +1538,8 @@ TextureImporter:
         serializedVersion: 2
         x: 294
         y: 76
-        width: 40
-        height: 6
+        width: 85
+        height: 10
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -1906,6 +1906,28 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: 32x32-Tilesheet_73
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 231
+        width: 32
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 2, y: 2, z: 2, w: 3}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6473d8522b0dea34c8f722aa84953b8f
+      internalID: -239478584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -1991,6 +2013,7 @@ TextureImporter:
       32x32-Tilesheet_70: 644086749
       32x32-Tilesheet_71: 277079888
       32x32-Tilesheet_72: 354274168
+      32x32-Tilesheet_73: -239478584
       32x32-Tilesheet_8: 477566060432752925
       32x32-Tilesheet_9: -3809253233554092125
   mipmapLimitGroupName: 

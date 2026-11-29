@@ -14,6 +14,7 @@ namespace QuestFramework
         public bool speech1finished;
 
         public Q1Objective objectiveScript;
+        public StartQ2 startQ2Script;
 
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Start()
