@@ -17833,7 +17833,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 12}
+  m_AnchoredPosition: {x: 0, y: -152}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1643484230
@@ -17856,26 +17856,23 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Intelligence - If your character is a nerdy loser who''s adept in their
-    studiousness, invest in this skill!
+  m_text: 'Intelligence -  Determines the overall quantity of your mana.
 
 
-    Strength - Determines your character''s
-    sheer brawniness. If your character is so strong that they''re forbidden from
-    holding babies, you should invest in Strength for sure.
+    Strength
+    - Determines the amount of damage your character deals in combat.
 
 
-    Gift of Gab - If
-    your character has a silver, or even a golden tongue, this is their skill of
-    expertise!
+    Gift
+    of Gab - Affects likelihood of persuading and intimidating characters in dialogue.
 
 
-    Hardiness - Can your character handle being crushed under a
-    hydraulic press? If so, then dump points into this skill.
+    Hardiness
+    - Determines your character''s overall health.
 
 
-    Reflexes - Good
-    at dodging all the droplets in the shower? This skill is just for your character.
+    Reflexes - Affects the likelihood
+    of your character dodging any incoming attacks from enemies.
 
 '
   m_isRightToLeft: 0
@@ -17943,7 +17940,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -146.5102, y: -485.31445, z: -180.08508, w: -506.68042}
+  m_margin: {x: -146.5102, y: -485.31445, z: -180.08508, w: -178.21237}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
