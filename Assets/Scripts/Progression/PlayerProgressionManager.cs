@@ -45,6 +45,7 @@ namespace RyanBH.Progression.Manager
         {
             statsList[statIndex].AssignValue(valueAssigned);
             Debug.Log(valueAssigned + " was assigned to " + statsList[statIndex].GetStatName());
+            statsList[statIndex].CalculateBaseValue();
             statsList[statIndex].CalculateCurrentValue(levelMeter.GetLevel());
             FullyRestoreIfResource(statIndex);
         }
