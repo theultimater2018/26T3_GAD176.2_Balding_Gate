@@ -56,7 +56,6 @@ namespace SAE.GAD176.BaldingGate.CharacterCustomiser
         public int reflexes = 1;
         public int giftOfGab = 1;
         public int intelligence = 1;
-
         public int statPointsToSpend = 10;
 
 
