@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3391420955886a24ea67cd10b41cdd90, type: 3}
+  m_Name: CharacterData
+  m_EditorClassIdentifier: 
+  characterName: Vat
+  bodyTypes:
+  - {fileID: 9100000, guid: cc142ad7c841a4747bee09983b52dc9a, type: 2}
+  - {fileID: 9100000, guid: beaaa5e9bec0d294f8f9cb86a9688e54, type: 2}
+  - {fileID: 9100000, guid: c841ce9fc8f45f24190ae593dd9e1ade, type: 2}
+  torsoOptions:
+  - {fileID: 9100000, guid: c4b854dcf21b97c4cad6c87f461ee129, type: 2}
+  - {fileID: 9100000, guid: 15f8c897b3427504c883ee3072eefafb, type: 2}
+  - {fileID: 9100000, guid: ca1aad88b9b857146be5a9787a12c946, type: 2}
+  legOptions:
+  - {fileID: 9100000, guid: 5d8a12617a339a7428c8966cbee09075, type: 2}
+  - {fileID: 9100000, guid: 221af266515a4214bb2535e09b747fde, type: 2}
+  - {fileID: 9100000, guid: 97ae0763172b9d64eb32e5dea60e53fd, type: 2}
+  shoeOptions:
+  - {fileID: 9100000, guid: fe85f2a9fea6d8646b2b71892d5cefc7, type: 2}
+  - {fileID: 9100000, guid: 78bdedf491e7f954098e07d90abf3270, type: 2}
+  - {fileID: 9100000, guid: b080eafddeb2a064db05e857a4a4a51f, type: 2}
+  beltOptions:
+  - {fileID: 9100000, guid: 8a8d7af89138f0d4eb1f365c2b5031c1, type: 2}
+  - {fileID: 9100000, guid: a8d07e087aa1bad44a6ed4e212751385, type: 2}
+  handsOptions:
+  - {fileID: 9100000, guid: d9c9f867c1bd71f4f9e6faf295913a70, type: 2}
+  - {fileID: 9100000, guid: 2a87f4a53881b8146a67f09f2c973bfe, type: 2}
+  - {fileID: 9100000, guid: 220d8989df7cfed49bb9aea5acb0d4eb, type: 2}
+  headOptions:
+  - {fileID: 9100000, guid: 9989c6426c2efef4c808a5c4c542f0b8, type: 2}
+  - {fileID: 9100000, guid: 2eff43a6f992da5449bcaab2b46d1472, type: 2}
+  - {fileID: 9100000, guid: 199b7c8c6229ed942afd824c28ed6f45, type: 2}
+  bodyTypeIndex: 0
+  torsoIndex: 0
+  handsIndex: 0
+  legsIndex: 0
+  headIndex: 0
+  beltIndex: 0
+  shoeIndex: 0
+  strength: 1
+  hardiness: 1
+  reflexes: 1
+  giftOfGab: 1
+  intelligence: 1
+  statPointsToSpend: 10
