@@ -1994,7 +1994,7 @@ MonoBehaviour:
   playGame: {fileID: 1888362826}
   quitGame: {fileID: 466677815}
   LoadingScreenAlpha: {fileID: 86975830}
-  TargetScene: CharacterCreationSTANDIN
+  TargetScene: CharacterCustomiserScene
 --- !u!1 &1336290916
 GameObject:
   m_ObjectHideFlags: 0

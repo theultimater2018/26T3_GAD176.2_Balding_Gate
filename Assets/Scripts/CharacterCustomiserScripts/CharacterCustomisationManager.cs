@@ -133,7 +133,7 @@ namespace SAE.GAD176.BaldingGate.CharacterCustomiser
         public void ModifyGiftOfGab(int amount) => TryModifyStat(ref savedData.giftOfGab, amount);
         public void ModifyIntelligence(int amount) => TryModifyStat(ref savedData.intelligence, amount);
 
-        private void UpdateStatsUI()
+        public void UpdateStatsUI()
         {
             if (pointsRemainingText) pointsRemainingText.text = $"Skill Level Points Left: {savedData.statPointsToSpend}";
             if (strText) strText.text = savedData.strength.ToString();
@@ -462,7 +462,7 @@ namespace SAE.GAD176.BaldingGate.CharacterCustomiser
 
             // Can rename the scene string when branches are merged
             Debug.Log("Loading into gameplay scene...");
-            SceneManager.LoadScene("Gameplay Scene");
+            SceneManager.LoadScene("Main Level");
             
         }
     }

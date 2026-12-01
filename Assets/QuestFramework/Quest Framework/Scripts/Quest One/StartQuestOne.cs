@@ -1,5 +1,8 @@
+using RyanBH.Progression.LevelBar;
+using RyanBH.Progression.Manager;
 using UnityEngine;
 using UnityEngine.InputSystem;
+
 
 namespace QuestFramework
 {
@@ -16,6 +19,9 @@ namespace QuestFramework
         public Q1Objective objectiveScript;
         public StartQ2 startQ2Script;
         public GameObject quest2Object;
+
+        public PlayerLevelBar playerLevelBarScript;
+        public 
 
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Start()
@@ -87,6 +93,8 @@ namespace QuestFramework
                 isQuestOneOver = true;
                 hasQuestOnebeenHandedIn = true;
                 quest2Object.SetActive(true);
+                playerLevelBarScript.GainExperience(100);
+                playerLevelBarScript.LevelUpCheck();
             }
         }
 
@@ -119,6 +127,7 @@ namespace QuestFramework
         {
             OnSpacePressedInteract.AddListener(QuestAccepted);
             OnSpacePressedInteract.AddListener(QuestOnebeenHandedIn);
+
 
         }
 
