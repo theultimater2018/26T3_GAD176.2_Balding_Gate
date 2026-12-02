@@ -19238,11 +19238,11 @@ MonoBehaviour:
 
 
     Hardiness
-    - Determines your character''s overall health.
+    - Determines your character''s overall health and defense.
 
 
-    Reflexes - Affects the likelihood
-    of your character dodging any incoming attacks from enemies.
+    Reflexes - Affects
+    the likelihood of your character dodging any incoming attacks from enemies.
 
 '
   m_isRightToLeft: 0
@@ -19341,7 +19341,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1659399224
 RectTransform:
   m_ObjectHideFlags: 0
@@ -25029,7 +25029,7 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1569409513161199156, guid: 75aa70ff1c0964648b3992fd57ecea42, type: 3}
-      insertIndex: -1
+      insertIndex: 3
       addedObject: {fileID: 8618551181642058552}
   m_SourcePrefab: {fileID: 100100000, guid: 75aa70ff1c0964648b3992fd57ecea42, type: 3}
 --- !u!1 &2424524752405602313 stripped
