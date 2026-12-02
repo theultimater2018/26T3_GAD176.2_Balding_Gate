@@ -23019,11 +23019,8 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1569409513161199156, guid: 75aa70ff1c0964648b3992fd57ecea42, type: 3}
-      insertIndex: -1
+      insertIndex: 3
       addedObject: {fileID: 8618551181642058552}
-    - targetCorrespondingSourceObject: {fileID: 1569409513161199156, guid: 75aa70ff1c0964648b3992fd57ecea42, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 8618551181642058553}
   m_SourcePrefab: {fileID: 100100000, guid: 75aa70ff1c0964648b3992fd57ecea42, type: 3}
 --- !u!1 &2424524752405602313 stripped
 GameObject:
@@ -23102,27 +23099,6 @@ MonoBehaviour:
   handsIndexText: {fileID: 2016796000}
   beltIndexText: {fileID: 464515471}
   torsoIndexText: {fileID: 565370102}
---- !u!114 &8618551181642058553
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2424524752405602313}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 24ab9268817a0b84686c31290df108e1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  levelMeter: {fileID: 11400000, guid: 670df33497e5cdb4c886a204e79ca727, type: 2}
-  statsList:
-  - {fileID: 11400000, guid: c8fec1d6abdbdcd43aab1dd8cb9a1729, type: 2}
-  - {fileID: 11400000, guid: ceb0e0cd7aefaf34a94b815d89d2da18, type: 2}
-  - {fileID: 11400000, guid: 5762d2104b7bd2b4abd91712a99679f2, type: 2}
-  - {fileID: 11400000, guid: 3f4f9f59a68ff934fa95e0637b1619aa, type: 2}
-  - {fileID: 11400000, guid: 018801ae191557f4e83fe8154a110824, type: 2}
-  - {fileID: 11400000, guid: 758ab0b3ce8b7e24ca34bb15fd962b63, type: 2}
-  - {fileID: 11400000, guid: f7e588928b6cd9d458f20e0f912c381c, type: 2}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
