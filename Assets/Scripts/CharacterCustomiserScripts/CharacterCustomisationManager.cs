@@ -1,10 +1,8 @@
-using NUnit.Framework;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using UnityEngine.UI;
-using UnityEngine.UIElements;
+using RyanBH.Progression.Manager;
 
 ///<summary>
 /// Script for customising cosmetic options and their hex colours, as well as character name and skills.
@@ -459,6 +457,14 @@ namespace SAE.GAD176.BaldingGate.CharacterCustomiser
             string json = JsonUtility.ToJson(savedData);
             PlayerPrefs.SetString("SavedCharacterJSON", json);
             PlayerPrefs.Save();
+
+            EventsProgression.onCustomizeComplete?.Invoke(0, savedData.hardiness);
+            EventsProgression.onCustomizeComplete?.Invoke(1, savedData.intelligence);
+            EventsProgression.onCustomizeComplete?.Invoke(2, savedData.strength);
+            EventsProgression.onCustomizeComplete?.Invoke(3, savedData.hardiness);
+            EventsProgression.onCustomizeComplete?.Invoke(4, savedData.giftOfGab);
+            EventsProgression.onCustomizeComplete?.Invoke(5, savedData.intelligence);
+            EventsProgression.onCustomizeComplete?.Invoke(6, savedData.reflexes);
 
             // Can rename the scene string when branches are merged
             Debug.Log("Loading into gameplay scene...");
