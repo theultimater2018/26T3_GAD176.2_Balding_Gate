@@ -20,9 +20,6 @@ namespace QuestFramework
         public StartQ2 startQ2Script;
         public GameObject quest2Object;
 
-        public PlayerLevelBar playerLevelBarScript;
-        public 
-
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Start()
         {
@@ -93,8 +90,6 @@ namespace QuestFramework
                 isQuestOneOver = true;
                 hasQuestOnebeenHandedIn = true;
                 quest2Object.SetActive(true);
-                playerLevelBarScript.GainExperience(100);
-                playerLevelBarScript.LevelUpCheck();
             }
         }
 

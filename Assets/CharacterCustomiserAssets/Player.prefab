@@ -233,6 +233,7 @@ GameObject:
   - component: {fileID: 3179658346877066604}
   - component: {fileID: 7917718572474414875}
   - component: {fileID: -2962720646897437896}
+  - component: {fileID: -4654013229031135601}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -401,6 +402,27 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!114 &-4654013229031135601
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1569409513161199156}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 24ab9268817a0b84686c31290df108e1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  levelMeter: {fileID: 11400000, guid: 670df33497e5cdb4c886a204e79ca727, type: 2}
+  statsList:
+  - {fileID: 11400000, guid: c8fec1d6abdbdcd43aab1dd8cb9a1729, type: 2}
+  - {fileID: 11400000, guid: ceb0e0cd7aefaf34a94b815d89d2da18, type: 2}
+  - {fileID: 11400000, guid: 5762d2104b7bd2b4abd91712a99679f2, type: 2}
+  - {fileID: 11400000, guid: 3f4f9f59a68ff934fa95e0637b1619aa, type: 2}
+  - {fileID: 11400000, guid: 018801ae191557f4e83fe8154a110824, type: 2}
+  - {fileID: 11400000, guid: 758ab0b3ce8b7e24ca34bb15fd962b63, type: 2}
+  - {fileID: 11400000, guid: f7e588928b6cd9d458f20e0f912c381c, type: 2}
 --- !u!1 &1776005315490611635
 GameObject:
   m_ObjectHideFlags: 0
