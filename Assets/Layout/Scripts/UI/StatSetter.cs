@@ -32,7 +32,8 @@ namespace SAE.GAD176.BaldingGate.CharacterCustomiser
         // Start is called once before the first execution of Update after the MonoBehaviour is created
         void Start()
         {
-
+            SetStats();
+            SetCharacterName();
         }
 
         // Update is called once per frame
