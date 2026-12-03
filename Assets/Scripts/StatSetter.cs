@@ -53,8 +53,6 @@ namespace SAE.GAD176.BaldingGate.CharacterCustomiser
             gabText.text = gab.GetCurrentValue().ToString();
             rfxText.text = reflex.GetCurrentValue().ToString();
 
-            intText.text = characterData.intelligence.ToString();
-
         }
 
         public void SetCharacterName()

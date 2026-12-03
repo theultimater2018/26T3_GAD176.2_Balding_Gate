@@ -1,5 +1,7 @@
+using RyanBH.Progression.Manager;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using RyanBH.Progression.Stats;
 
 namespace QuestFramework
 {
@@ -91,6 +93,7 @@ namespace QuestFramework
                 isQuestTwoOver = true;
                 hasQuestOnebeenHandedIn = true;
                 questTargetPrompt.SetActive(false);
+                EventsProgression.onQuestComplete?.Invoke(25);
             }
         }
 
