@@ -1,4 +1,3 @@
-using RyanBH.Progression.LevelBar;
 using RyanBH.Progression.Manager;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -90,6 +89,7 @@ namespace QuestFramework
                 isQuestOneOver = true;
                 hasQuestOnebeenHandedIn = true;
                 quest2Object.SetActive(true);
+                EventsProgression.onQuestComplete?.Invoke(30);
             }
         }
 

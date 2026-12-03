@@ -1,6 +1,7 @@
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.InputSystem;
+using RyanBH.Progression.Manager;
 using TMPro;
 
 namespace QuestFramework

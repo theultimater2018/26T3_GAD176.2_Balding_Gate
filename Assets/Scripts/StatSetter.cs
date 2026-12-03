@@ -48,11 +48,13 @@ namespace SAE.GAD176.BaldingGate.CharacterCustomiser
         public void SetStats()
         {
             intText.text = intell.GetCurrentValue().ToString();
-            intText.text = str.GetCurrentValue().ToString();
-            intText.text = hard.GetCurrentValue().ToString();
-            intText.text = gab.GetCurrentValue().ToString();
-            intText.text = reflex.GetCurrentValue().ToString();
-           
+            strText.text = str.GetCurrentValue().ToString();
+            hrdText.text = hard.GetCurrentValue().ToString();
+            gabText.text = gab.GetCurrentValue().ToString();
+            rfxText.text = reflex.GetCurrentValue().ToString();
+
+            intText.text = characterData.intelligence.ToString();
+
         }
 
         public void SetCharacterName()
