@@ -89,7 +89,7 @@ namespace QuestFramework
                 isQuestOneOver = true;
                 hasQuestOnebeenHandedIn = true;
                 quest2Object.SetActive(true);
-                EventsProgression.onQuestComplete?.Invoke(15);
+                EventsProgression.onQuestComplete?.Invoke(10);
             }
         }
 
