@@ -232,6 +232,7 @@ GameObject:
   - component: {fileID: 2342752461481209081}
   - component: {fileID: 7037250602927286456}
   - component: {fileID: 4189349642144390149}
+  - component: {fileID: 7195988594502944638}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -323,6 +324,32 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 018801ae191557f4e83fe8154a110824, type: 2}
   - {fileID: 11400000, guid: 758ab0b3ce8b7e24ca34bb15fd962b63, type: 2}
   - {fileID: 11400000, guid: f7e588928b6cd9d458f20e0f912c381c, type: 2}
+--- !u!114 &7195988594502944638
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1569409513161199156}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09ef5b59191c46445a8766bd58038828, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  characterData: {fileID: 0}
+  intText: {fileID: 0}
+  strText: {fileID: 0}
+  gabText: {fileID: 0}
+  hrdText: {fileID: 0}
+  rfxText: {fileID: 0}
+  intell: {fileID: 0}
+  str: {fileID: 0}
+  hard: {fileID: 0}
+  gab: {fileID: 0}
+  reflex: {fileID: 0}
+  levelBar: {fileID: 0}
+  levelBarText: {fileID: 0}
+  characterNameField: {fileID: 0}
 --- !u!1 &1776005315490611635
 GameObject:
   m_ObjectHideFlags: 0
