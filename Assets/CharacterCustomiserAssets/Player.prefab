@@ -278,7 +278,7 @@ MonoBehaviour:
   bodyAnimator: {fileID: 8862580742523620829}
   torsoAnimator: {fileID: 1980202611954797412}
   beltAnimator: {fileID: 2462619162016878234}
-  legsAnimator: {fileID: 8389499931000151278}
+  legsAnimator: {fileID: 7959128810697906172}
   handsAnimator: {fileID: 5478524558005076809}
   headAnimator: {fileID: 8389499931000151278}
   shoesAnimator: {fileID: 7440543479287287837}

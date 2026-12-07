@@ -164,6 +164,7 @@ namespace SAE.GAD176.BaldingGate.CharacterCustomiser
             bodyTypeIndex = Cycle(bodyTypeIndex + direction, savedData.bodyTypes.Count);
             SwapAnimatorController(bodyAnimator, savedData.bodyTypes[bodyTypeIndex]);
 
+            savedData.bodyTypeIndex = bodyTypeIndex;
             bodyIndexText.text = $"{bodyTypeIndex + 1} / {savedData.bodyTypes.Count}";
         }
         public void CycleTorso(int direction)
@@ -172,6 +173,7 @@ namespace SAE.GAD176.BaldingGate.CharacterCustomiser
             torsoIndex = Cycle(torsoIndex + direction, savedData.torsoOptions.Count);
             SwapAnimatorController(torsoAnimator, savedData.torsoOptions[torsoIndex]);
 
+            savedData.torsoIndex = torsoIndex;
             torsoIndexText.text = $"{torsoIndex + 1} / {savedData.torsoOptions.Count}";
         }
         public void CycleBelts(int direction)
@@ -180,6 +182,7 @@ namespace SAE.GAD176.BaldingGate.CharacterCustomiser
             beltIndex = Cycle(beltIndex + direction, savedData.beltOptions.Count);
             SwapAnimatorController(beltAnimator, savedData.beltOptions[beltIndex]);
 
+            savedData.beltIndex = beltIndex;
             beltIndexText.text = $"{beltIndex + 1} / {savedData.beltOptions.Count}";
         }
         public void CycleShoes(int direction)
@@ -188,6 +191,7 @@ namespace SAE.GAD176.BaldingGate.CharacterCustomiser
             shoeIndex = Cycle(shoeIndex + direction, savedData.shoeOptions.Count);
             SwapAnimatorController(shoeAnimator, savedData.shoeOptions[shoeIndex]);
 
+            savedData.shoeIndex = shoeIndex;
             shoeIndexText.text = $"{shoeIndex + 1} / {savedData.shoeOptions.Count}";
         }
         public void CycleHeads(int direction)
@@ -196,6 +200,7 @@ namespace SAE.GAD176.BaldingGate.CharacterCustomiser
             headIndex = Cycle(headIndex + direction, savedData.headOptions.Count);
             SwapAnimatorController(headAnimator, savedData.headOptions[headIndex]);
 
+            savedData.headIndex = headIndex;
             headIndexText.text = $"{headIndex + 1} / {savedData.headOptions.Count}";
         }
         public void CycleLegs(int direction)
@@ -204,6 +209,7 @@ namespace SAE.GAD176.BaldingGate.CharacterCustomiser
             legIndex = Cycle(legIndex + direction, savedData.legOptions.Count);
             SwapAnimatorController(legsAnimator, savedData.legOptions[legIndex]);
 
+            savedData.legsIndex = legIndex;
             legsIndexText.text = $"{legIndex + 1} / {savedData.legOptions.Count}";
         }
         public void CycleHands(int direction)
@@ -212,9 +218,9 @@ namespace SAE.GAD176.BaldingGate.CharacterCustomiser
             handIndex = Cycle(handIndex + direction, savedData.handsOptions.Count);
             SwapAnimatorController(handsAnimator, savedData.handsOptions[handIndex]);
 
+            savedData.handsIndex = handIndex;
             handsIndexText.text = $"{handIndex + 1} / {savedData.handsOptions.Count}";
         }
-
 
         private void SwapAnimatorController(Animator targetAnimator, RuntimeAnimatorController newController)
         {

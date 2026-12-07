@@ -41,11 +41,11 @@ MonoBehaviour:
   - {fileID: 9100000, guid: 2eff43a6f992da5449bcaab2b46d1472, type: 2}
   - {fileID: 9100000, guid: 199b7c8c6229ed942afd824c28ed6f45, type: 2}
   bodyTypeIndex: 0
-  torsoIndex: 0
+  torsoIndex: 2
   handsIndex: 0
-  legsIndex: 0
+  legsIndex: 2
   headIndex: 0
-  beltIndex: 0
+  beltIndex: 1
   shoeIndex: 0
   strength: 1
   hardiness: 1
