@@ -24969,6 +24969,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 2342752461481209081, guid: 75aa70ff1c0964648b3992fd57ecea42, type: 3}
+      propertyPath: legsAnimator
+      value: 
+      objectReference: {fileID: 215103280613388230}
     - target: {fileID: 3158997423532188927, guid: 75aa70ff1c0964648b3992fd57ecea42, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
