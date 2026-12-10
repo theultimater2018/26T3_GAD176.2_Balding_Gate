@@ -1,6 +1,5 @@
 using System.Runtime.InteropServices;
 using TMPro;
-using UnityEditor.Overlays;
 using UnityEngine;
 using RyanBH.Progression.Stats;
 using RyanBH.Progression.LevelBar;
